@@ -6,7 +6,7 @@ terraform {
     }
   }
 }
-
+123
 provider "google" {
   project = "batchno44"
   region  = "us-central1"
